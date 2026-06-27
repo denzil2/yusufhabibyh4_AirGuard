@@ -71,8 +71,9 @@ Displays:
 ### *6. Future Exposure Simulation*
 1. Exposure Prediction: Forecasts your upcoming pollution exposure based on recent trends and current lifestyle patterns.
 2. Smart Simulation Mode: Lets you simulate how following recommended actions can reduce future exposure.
-3. Visual Projection Graphs: Extends weekly and monthly analytics with predicted values shown distinctly for clarity.
-4. Actionable Health Insights: Quantifies potential reduction (e.g., “Reduce exposure by 32%”) to encourage preventive decisions.
+3. Partner with local health institutios for validation
+4. Visual Projection Graphs: Extends weekly and monthly analytics with predicted values shown distinctly for clarity.
+5. Actionable Health Insights: Quantifies potential reduction (e.g., “Reduce exposure by 32%”) to encourage preventive decisions.
 ---
 ## 💻Tech Stack & Dependencies 
 
